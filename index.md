@@ -24,7 +24,7 @@ I was honoured to receive the [Peter Gavin Hall Institute of Mathematical Statis
 
 I am looking for students interested in LLMs (see our short course [slides](https://github.com/noncollapse/LLM_short_course)), reinforcement learning (see my lecture [slides](https://github.com/callmespring/RL-short-course)) and statistics.  
 
-My email <c.shi7@lse.ac.uk>. My [GitHub](https://github.com/callmespring). 
+My email <callmespring@gmail.com>. My [GitHub](https://github.com/callmespring). 
 
 ### News
 - **Nov 2026**:
