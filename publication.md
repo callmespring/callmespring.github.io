@@ -91,7 +91,7 @@ Hu, L\*., Li, M\*., **Shi, C.**, Wu, Z. and Fryzlewicz, P. [Doubly Inhomogeneous
     <span class="publication-logo-badge badge-ml">KDD</span>
   </div>
   <div class="pub-content" style="flex: 1;">
-   Wen, Q., Wu, X., Li, T., Tang, N. <strong>Shi, C.</strong>, Zhang, Y. and Zhu, H. (2026). Dynamic Subsidy Allocation with Budget-Feasible Stochastic Policies and Reliable Reinforcement Learning. 
+   Wen, Q., Wu, X., Li, T., Tang, N. <strong>Shi, C.</strong>, Zhang, Y. and Zhu, H. (2026). <a href="https://arxiv.org/pdf/2612.03654">Dynamic Subsidy Allocation with Budget-Feasible Stochastic Policies and Reliable Reinforcement Learning</a> 
   </div>
 </div>
 
