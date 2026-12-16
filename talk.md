@@ -5,6 +5,8 @@ title: Talk
 
 ### Talk
 
+* 2026 Project Review and Academic Symposium for the Young Scientists Programme of the National Key R&D Programme of China, Beijing, China, Dec 2026 (invited), [Can Tabular Foundation Models Amortize Statistical Inference](https://kaiye.noncollapse.com/kai-talks/TabCon/#/1)
+
 * Seminar at Tsinghua University, Department of Statistics, Beijing, China, Dec 2026 (invited), [Can Tabular Foundation Models Amortize Statistical Inference](https://kaiye.noncollapse.com/kai-talks/TabCon/#/1)
 
 * Seminar at Renmin University of China, Institute of Statistics and Big Data, Beijing, China, Dec 2026 (invited), [Can Tabular Foundation Models Amortize Statistical Inference](https://kaiye.noncollapse.com/kai-talks/TabCon/#/1)
