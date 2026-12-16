@@ -5,6 +5,14 @@ title: Talk
 
 ### Talk
 
+* Seminar at Renmin University of China, Institute of Statistics and Big Data, Beijing, China, Dec 2026 (invited), [Can Tabular Foundation Models Amortize Statistical Inference](https://kaiye.noncollapse.com/kai-talks/TabCon/#/1)
+
+* Seminar at Nankai University, School of Statistics, Tianjin, China, Dec 2026 (invited), [Can Tabular Foundation Models Amortize Statistical Inference](https://kaiye.noncollapse.com/kai-talks/TabCon/#/1)
+
+* Seminar at Hong Kong Polytechnic University, HK, China, Dec 2026 (invited), [Can Tabular Foundation Models Amortize Statistical Inference](https://kaiye.noncollapse.com/kai-talks/TabCon/#/1)
+
+* Seminar at Department of Mathematics, the Hong Kong University of Science and Technology, HK, China, Dec 2026 (invited), [Can Tabular Foundation Models Amortize Statistical Inference](https://kaiye.noncollapse.com/kai-talks/TabCon/#/1)
+
 * 2026 UM Econometrics Workshop, University of Macau, Macau, China, Dec 2026 (invited), [Can Tabular Foundation Models Amortize Statistical Inference](https://kaiye.noncollapse.com/kai-talks/TabCon/#/1)
 
 * Seminar at School of Statistics, Beijing Normal University at Zhuhai, Zhuhai, China, Dec 2026 (invited), [Can Tabular Foundation Models Amortize Statistical Inference](https://kaiye.noncollapse.com/kai-talks/TabCon/#/1)
@@ -122,7 +130,7 @@ title: Talk
 
 * Joint Statistical Meeting, Nashville, USA, Aug 2025 (invited), [Doubly robust alignment for LLMs](./slides/DRPO.pdf)
 
-* Seminar at Nankai University, School of Statistics, Shanghai, China, Aug 2025 (invited), [Doubly robust alignment for LLMs](./slides/DRPO.pdf)
+* Seminar at Nankai University, School of Statistics, Tianjin, China, Aug 2025 (invited), [Doubly robust alignment for LLMs](./slides/DRPO.pdf)
 
 * Seminar at Shangdong University of Finance and Statistics, School of Statistics, Shanghai, China, July 2025 (invited), [Doubly robust alignment for LLMs](./slides/DRPO.pdf)
 
